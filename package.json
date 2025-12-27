@@ -1,0 +1,30 @@
+{
+  "name": "appstore-prep",
+  "version": "1.0.0",
+  "description": "Automated App Store asset generation for Vue/Capacitor and React Native apps",
+  "main": "src/index.js",
+  "bin": {
+    "appstore-prep": "./src/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "prep": "node src/index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "glob": "^10.3.10",
+    "inquirer": "^9.2.15",
+    "litellm": "^1.0.0",
+    "openai": "^4.28.0",
+    "ora": "^8.0.1",
+    "sharp": "^0.33.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "ServiceVision",
+  "license": "MIT"
+}
